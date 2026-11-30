@@ -1,83 +1,99 @@
+/* Estilos generales de la página */
 body {
     background-color: #f0ecec;
     font-family: Arial, sans-serif;
     text-align: center;
 }
 
+/* Título principal */
 h1 {
     color: #638331;
     font-size: 36px;
 }
 
+/* Títulos secundarios */
 h2 {
     color: #333333;
 }
 
+/* Párrafos */
 p {
     color: #555555;
     font-size: 18px;
 }
+
+/* Contenedor del menú de navegación */
 nav {
     background-color: #203825;
-    padding: 20px;
-    display: flex;
-    justify-content: center;
-    gap: 30px;
+    padding: 20px; 
+    display: flex; 
+    justify-content: center; 
+    gap: 30px; 
 }
 
+/* Enlaces dentro del menú */
 nav a {
     color: white;
-    text-decoration: none;
+    text-decoration: none; /* Quita el subrayado */
     font-size: 18px;
 }
 
+/* Al pasar el mouse sobre un enlace */
 nav a:hover {
-    color: #38bdf8;
+    color: #f0f0f0;
 }
 
+/* Tarjeta individual de cada producto */
 .producto {
     background-color: white;
     width: 250px;
     padding: 20px;
-    margin: 20px 0;
-    border-radius: 10px;
+    margin: 20px 0; /* Margen vertical */
+    border-radius: 10px; /* Esquinas redondeadas */
+
+    /* Sombra: desplazamiento horizontal, vertical,
+       desenfoque y color con transparencia */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
+/* Contenedor general de los productos */
 .catalogo {
     display: flex;
     justify-content: center;
     gap: 20px;
-    flex-wrap: wrap;
+    flex-wrap: wrap; /* Permite pasar a otra fila */
 }
 
+/* Imágenes dentro de cada producto */
 .producto img {
     width: 100%;
     height: 180px;
-    object-fit: contain;
+    object-fit: contain; /* Evita recortar o deformar la imagen */
     border-radius: 8px;
 }
 
+/* FORMULARIO DE CONTACTO */
 
-/* Formulario de contacto */
-
+/* Contenedor del formulario seleccionado por ID */
 #formularioContacto {
     background-color: white;
     max-width: 450px;
-    margin: 30px auto;
+    margin: 30px auto; /* Centrado horizontal */
     padding: 30px;
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
     text-align: left;
 }
 
+/* Etiquetas de los campos del formulario */
 #formularioContacto label {
-    display: block;
+    display: block; /* Ocupa su propia línea */
     margin-bottom: 8px;
     font-weight: bold;
     color: #203825;
 }
 
+/* Estilos compartidos entre campos y área de texto */
 #formularioContacto input,
 #formularioContacto textarea {
     width: 100%;
@@ -85,38 +101,45 @@ nav a:hover {
     margin-bottom: 12px;
     border: 1px solid #ccc;
     border-radius: 6px;
+
+    /* Incluye el borde y padding dentro del ancho */
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
 
+/* Botón del formulario */
 #formularioContacto button {
     background-color: #203825;
     color: white;
     padding: 12px 20px;
     border: none;
     border-radius: 6px;
-    cursor: pointer;
+    cursor: pointer; /* Cursor en forma de mano */
     font-size: 16px;
 }
 
+/* Al pasar el mouse sobre el botón */
 #formularioContacto button:hover {
     background-color: #638331;
 }
 
+/* Mensajes de error del formulario */
 #formularioContacto p {
     color: #c0392b;
     font-size: 14px;
     margin-top: 0;
 }
 
+/* Contenedor del resultado del formulario */
 #resultado {
     max-width: 500px;
     margin: 25px auto;
     padding: 15px;
 }
 
+/* Enlace de WhatsApp */
 #resultado a {
-    display: inline-block;
+    display: inline-block; /* Permite darle estilo de botón */
     background-color: #25d366;
     color: white;
     padding: 14px 20px;
@@ -126,22 +149,24 @@ nav a:hover {
     font-weight: bold;
 }
 
+/* CARRUSEL DE IMÁGENES */
 
-/* Carrusel de imágenes */
-
+/* Sección general del carrusel */
 .seccion-carrusel {
     text-align: center;
     padding: 30px 20px;
 }
 
+/* Contenedor de la imagen y los botones */
 .carrusel {
     display: flex;
-    align-items: center;
+    align-items: center; /* Centrado vertical */
     justify-content: center;
     gap: 15px;
     margin: 25px auto;
 }
 
+/* Imagen principal del carrusel */
 #imagenCarrusel {
     width: 350px;
     height: 300px;
@@ -152,6 +177,7 @@ nav a:hover {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
+/* Botones para cambiar las imágenes */
 .carrusel button {
     background-color: #203825;
     color: white;
@@ -162,11 +188,12 @@ nav a:hover {
     font-size: 22px;
 }
 
+/* Al pasar el mouse sobre los botones */
 .carrusel button:hover {
     background-color: #638331;
 }
 
-
+/* Destaca el enlace de la página actual */
 nav a.activo {
     color: #b5d47c;
     border-bottom: 2px solid #b5d47c;
